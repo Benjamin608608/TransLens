@@ -1,0 +1,22 @@
+appId: com.translens.app
+productName: TransLens
+directories:
+  output: release
+files:
+  - dist/**/*
+  - assets/**/*
+mac:
+  target:
+    - dmg
+    - zip
+  icon: assets/icons/icon.icns
+  category: public.app-category.productivity
+  extendInfo:
+    NSScreenCaptureUsageDescription: "TransLens needs screen recording permission to capture and translate text on your screen."
+win:
+  target:
+    - nsis
+  icon: assets/icons/icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
